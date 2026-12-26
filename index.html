@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz cumpleaños Amor ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg, #ffe0ec, #ffc1d8, #fff0f5);
+  color: #873b5a;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 650px;
+  margin: 25px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 8px 30px #b94c7740;
+}
+
+h1, h2 {
+  color: #e34d83;
+}
+
+.heart {
+  font-size: 65px;
+  animation: latido 1.2s infinite;
+}
+
+@keyframes latido {
+  50% { transform: scale(1.2); }
+}
+
+.box {
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px 0;
+  border: 1px dashed #ed8eae;
+}
+
+.age {
+  font-size: 85px;
+  font-weight: bold;
+  color: #e34d83;
+}
+
+.cake {
+  font-size: 90px;
+  cursor: pointer;
+}
+
+button {
+  background: #e34d83;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 25px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #bd3268;
+}
+
+.hidden {
+  display: none;
+}
+
+.letter {
+  background: #fff8fb;
+  border: 2px solid #ffc0d6;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: left;
+  line-height: 1.8;
+}
+
+iframe {
+  border-radius: 15px;
+  max-width: 100%;
+}
+
+.floating {
+  position: fixed;
+  top: -30px;
+  animation: caer 4s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes caer {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="heart">❤️</div>
+
+  <h1>¡Feliz cumpleaños, Amor!</h1>
+
+  <p>
+    Hoy es un día especial para una señorita
+    que está entrando a la tercera edad. 😂
+  </p>
+
+  <div class="box">
+    <h2>🚨 COMUNICADO OFICIAL 🚨</h2>
+    <p>Se informa que una señorita acaba de cumplir...</p>
+
+    <div class="age">19</div>
+
+    <h2>¡AÑOS! 😂</h2>
+
+    <p>
+      ¡Felicidades, mi viejita!
+      Ya estás a un añito de los 20.
+      Ve preparando tu bastón. 🤣❤️
+    </p>
+  </div>
+
+  <h2>📋 Diagnóstico de cumpleaños</h2>
+
+  <div class="box">
+    <p>❤️ Belleza: 100%</p>
+    <p>🥰 Ternura: Demasiada</p>
+    <p>😂 Edad: 19 (casi jubilada)</p>
+    <p>💘 Capacidad de enamorarme: Peligrosamente alta</p>
+  </div>
+
+  <h2>🎂 Tu pastel de cumpleaños</h2>
+
+  <p>Toca el pastel para recibir tu deseo.</p>
+
+  <div class="cake" onclick="pastel()">🎂</div>
+
+  <p id="deseo" class="hidden">
+    ✨ Que todos tus sueños se hagan realidad,
+    mi viejita hermosa. ❤️
+  </p>
+
+  <button onclick="pastel()">Soplar las velitas 🕯️</button>
+
+  <!-- CANCIÓN ESPECIAL -->
+  <div class="box">
+    <h2>🎶 Una canción para ti</h2>
+
+    <p>Mi Niña Bonita - Chino & Nacho ❤️</p>
+
+    <iframe
+      width="100%"
+      height="200"
+      src="https://www.youtube.com/embed/Oe1fRwgGu5E"
+      title="Mi Niña Bonita"
+      frameborder="0"
+      allow="accelerometer; encrypted-media; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+
+    <p>
+      Porque para mí siempre serás
+      mi niña bonita. 🥹💕
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>💌 Tengo algo que decirte...</h2>
+
+    <p>
+      No creas que todo esto es solamente
+      para molestarte por tus 19 años. 😂
+    </p>
+
+    <button onclick="carta()">Abrir tu cartita ❤️</button>
+  </div>
+
+  <div id="carta" class="hidden">
+
+    <div class="letter">
+
+      <h2>Para mi Amor ❤️</h2>
+
+      <p>Mi viejita hermosa:</p>
+
+      <p>
+        Tal vez no llevamos muchísimo tiempo juntos,
+        pero en estos pocos meses has conseguido
+        convertirte en alguien muy especial para mí.
+      </p>
+
+      <p>
+        Me alegra haberte conocido, compartir momentos
+        contigo, reírnos juntos y poder formar parte
+        de tu vida.
+      </p>
+
+      <p>
+        No sé qué nos tenga preparado el futuro,
+        pero quiero seguir conociéndote, compartir
+        muchos momentos bonitos y crear recuerdos
+        contigo.
+      </p>
+
+      <p>
+        Hoy cumples 19 años, así que oficialmente
+        estás más cerca de los 20 que de los 10.
+        ¡Qué rápido pasa el tiempo, abuelita! 😂
+      </p>
+
+      <p>
+        Fuera de bromas, deseo que la vida te regale
+        muchísima felicidad, salud, amor y que puedas
+        cumplir cada uno de tus sueños.
+      </p>
+
+      <p>
+        Nunca dejes de ser esa personita tan bonita
+        que me encanta conocer cada día.
+      </p>
+
+      <h2 style="text-align:center">
+        ¡FELIZ CUMPLEAÑOS, MI VIEJITA! 🎂❤️
+      </h2>
+
+      <p style="text-align:center">
+        Con mucho cariño, de alguien que está feliz
+        de tenerte en su vida. 🥹
+      </p>
+
+    </div>
+
+    <div class="heart">❤️</div>
+    <h2>Te quiero mucho, Amor.</h2>
+
+  </div>
+
+  <p style="margin-top:30px">
+    Hecho especialmente para una viejita de 19 años. 😂❤️
+  </p>
+
+</div>
+
+<script>
+
+function pastel() {
+  document.getElementById("deseo")
+    .classList.remove("hidden");
+
+  corazones();
+
+  alert("¡Pide un deseo, mi viejita! 🎂❤️");
+}
+
+function carta() {
+  const elemento = document.getElementById("carta");
+
+  elemento.classList.remove("hidden");
+
+  corazones();
+
+  elemento.scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function corazones() {
+  const simbolos = ["❤️", "💕", "💗", "🌸", "✨"];
+
+  for (let i = 0; i < 25; i++) {
+    const h = document.createElement("div");
+
+    h.className = "floating";
+    h.textContent =
+      simbolos[Math.floor(Math.random() * simbolos.length)];
+
+    h.style.left = Math.random() * 100 + "vw";
+    h.style.fontSize = "25px";
+
+    document.body.appendChild(h);
+
+    setTimeout(() => h.remove(), 4000);
+  }
+}
+
+</script>
+
+</body>
+</html>
